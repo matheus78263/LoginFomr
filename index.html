@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matheus Sousa 78263</title>
+    
+</head>
+<body>
+    <script src="Login.js"></script>
+
+       <h1>Student Sign-in Form</h1>
+<form id="myBigForm" class="label-above">
+   <div class="form-group">
+      <label for="firstName">First Name:</label>
+      <input type="text" id="firstName" name="firstName" placeholder="e.g., John" required>
+      <span id="firstNameError" class="error-text">First name is required.</span>
+   </div>
+
+   <div class="form-group">
+      <label for="lastName">Last Name:</label>
+      <input type="text" id="lastName" name="lastName" placeholder="e.g., Smith" required>
+      <span id="lastNameError" class="error-text">Last name is required.</span>
+   </div>
+   <div class="form-group">
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="e.g., [email protected]" required>
+    <span id="emailError" class="error-text">Please enter a valid email address.</span>
+</div>
+
+<div class="form-group">
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+    <span id="passwordError" class="error-text">Password must be at least 8 characters.</span>
+</div>
+
+<div class="form-group">
+    <label for="studentId">Student ID:</label>
+    <input type="number" id="studentId" name="studentId" placeholder="5-digit ID (10000-99999)" required>
+    <span id="studentIdError" class="error-text">ID must be in range 10000-99999</span>
+</div>
+
+   <button type="submit">Submit</button>
+</form>
+</body>
+</html>
